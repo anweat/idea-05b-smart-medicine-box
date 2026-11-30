@@ -6,7 +6,7 @@
     README.md      许可一节之后加 v5 一节（只加一次）
     docs/v5/       GitHub Pages：index.html（介绍页）+ 3d.html（3D 实时预览）+ assets/
     docs/index.html、docs/v3/index.html   顶部入口条指向 v5（每次按最新文案重写）
-专利附图与说明（design/patent/）**不**同步：仓库是公开的，申请前公开会影响新颖性。
+专利附图与商业模式画布也同步（课程作业，不申请专利，公开无碍）。
 之后在仓库目录里 git add / commit / push。
 """
 import os, re, sys, shutil, glob, subprocess
@@ -29,6 +29,8 @@ FILES = {
     '05_脚本/tools/v2': [J('tools', 'v2', 'lib.py')],
     '05_脚本/tools': [J('tools', 'draw_lib.py')],
     '06_校验数据/v5': sorted(glob.glob(J('model', 'v5', '*.json'))),
+    '07_专利附图': sorted(glob.glob(J('design', 'patent', '图*.png'))) + [J('design', 'patent', '专利附图说明_v5.md')],
+    '08_商业模式画布': [J('design', f) for f in ('商业模式画布_适老智能药盒.png', '商业模式画布_适老智能药盒.pdf', '43_商业模式画布_v5.md')],
     '06_校验数据/v4': sorted(glob.glob(J('model', 'v4', '*.json'))),
 }
 
@@ -56,7 +58,9 @@ v5/
 ├─ 03_打印件/     装药漏斗模板 STL（mm）
 ├─ 04_渲染图/     可用性场景（勾杯 / 整盘提出 / 错相联动全开）、倒药仿真帧
 ├─ 05_脚本/       tools/v5（params.py 一处改参数）、tools/v4
-└─ 06_校验数据/   几何（full_qa）、力学（mech）、可用性（usability）、倒药仿真、湿度预算
+├─ 06_校验数据/   几何（full_qa）、力学（mech）、可用性（usability）、倒药仿真、湿度预算
+├─ 07_专利附图/   图1–图12 黑白线稿（Blender Freestyle + 脚本标注）+ 附图说明 / 附图标记说明
+└─ 08_商业模式画布/ BMI 模板填写版（PNG / PDF）+ 文字版
 ```
 
 ## 重建
@@ -129,6 +133,8 @@ def banner(prefix, here_is_v3=False):
 for page, prefix, is_v3 in ((os.path.join(REPO, 'docs', 'index.html'), 'v5/', False),
                             (os.path.join(REPO, 'docs', 'v3', 'index.html'), '../v5/', True)):
     t = open(page, encoding='utf-8').read()
+    if banner(prefix, is_v3) in t:                 # 入口条已是最新文案：不动（避免每次运行多出空行）
+        continue
     t = re.sub(r'<div id="v5-banner".*?</div>\n?', '', t, flags=re.S)
     if not is_v3:
         t = re.sub(r'<div id="v3-banner".*?</div>\n?', '', t, flags=re.S)       # 旧的 v3 入口条由 v5 入口条取代
