@@ -1,0 +1,119 @@
+{
+ "v1": {
+  "pills": [
+   {
+    "pill": "pill0",
+    "settled_inside": true,
+    "slide_start_deg": 14.0,
+    "exit_deg": 23.4,
+    "exit_x_mm": -29.9
+   },
+   {
+    "pill": "pill1",
+    "settled_inside": true,
+    "slide_start_deg": 18.7,
+    "exit_deg": 100.0,
+    "exit_x_mm": 7.2
+   },
+   {
+    "pill": "pill2",
+    "settled_inside": true,
+    "slide_start_deg": 14.0,
+    "exit_deg": 100.0,
+    "exit_x_mm": -1.8
+   },
+   {
+    "pill": "pill3",
+    "settled_inside": true,
+    "slide_start_deg": 14.6,
+    "exit_deg": 100.0,
+    "exit_x_mm": -12.1
+   },
+   {
+    "pill": "pill4",
+    "settled_inside": true,
+    "slide_start_deg": 21.1,
+    "exit_deg": 100.0,
+    "exit_x_mm": 11.3
+   },
+   {
+    "pill": "pill5",
+    "settled_inside": true,
+    "slide_start_deg": 12.3,
+    "exit_deg": 100.0,
+    "exit_x_mm": -13.4
+   }
+  ],
+  "n": 6,
+  "n_out": 6,
+  "remaining_at_70": 5,
+  "remaining_at_end": 0,
+  "first_slide_deg": 12.3,
+  "median_slide_deg": 14.6,
+  "first_exit_deg": 23.4,
+  "last_exit_deg": 100.0
+ },
+ "v3": {
+  "pills": [
+   {
+    "pill": "pill0",
+    "settled_inside": true,
+    "slide_start_deg": 19.3,
+    "exit_deg": 57.3,
+    "exit_x_mm": -7.1
+   },
+   {
+    "pill": "pill1",
+    "settled_inside": true,
+    "slide_start_deg": 30.4,
+    "exit_deg": 55.6,
+    "exit_x_mm": 7.2
+   },
+   {
+    "pill": "pill2",
+    "settled_inside": true,
+    "slide_start_deg": 16.4,
+    "exit_deg": 47.4,
+    "exit_x_mm": -2.6
+   },
+   {
+    "pill": "pill3",
+    "settled_inside": true,
+    "slide_start_deg": 13.5,
+    "exit_deg": 43.9,
+    "exit_x_mm": -7.6
+   },
+   {
+    "pill": "pill4",
+    "settled_inside": true,
+    "slide_start_deg": 1.8,
+    "exit_deg": 35.7,
+    "exit_x_mm": 1.8
+   },
+   {
+    "pill": "pill5",
+    "settled_inside": true,
+    "slide_start_deg": 14.6,
+    "exit_deg": 52.0,
+    "exit_x_mm": 3.5
+   }
+  ],
+  "n": 6,
+  "n_out": 6,
+  "remaining_at_70": 0,
+  "remaining_at_end": 0,
+  "first_slide_deg": 1.8,
+  "median_slide_deg": 16.4,
+  "first_exit_deg": 35.7,
+  "last_exit_deg": 57.3
+ },
+ "setup": {
+  "mu": 0.4,
+  "fps": 60,
+  "settle_s": 0.67,
+  "tilt_s": 2.85,
+  "tilt_max_deg": 100.0,
+  "pivot": "front lip outer edge",
+  "substeps": 30
+ }
+}

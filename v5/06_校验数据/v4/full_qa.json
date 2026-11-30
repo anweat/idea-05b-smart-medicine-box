@@ -1,0 +1,521 @@
+{
+ "removed": [
+  "CupWin_0",
+  "CupWin_1",
+  "CupWin_2",
+  "CupWin_3",
+  "CupWin_4",
+  "CupWin_5",
+  "CupWin_6",
+  "Cup_0",
+  "Cup_1",
+  "Cup_2",
+  "Cup_3",
+  "Cup_4",
+  "Cup_5",
+  "Cup_6",
+  "Desiccant",
+  "Gasket",
+  "Gasket.001",
+  "Gasket.002",
+  "Gasket.003",
+  "Gasket.004",
+  "Gasket.005",
+  "Gasket.006",
+  "GuideDisk",
+  "HingeRail",
+  "LoadCell",
+  "PillC0",
+  "PillC1",
+  "PillC2",
+  "PillC3",
+  "PillC5",
+  "PillT4",
+  "PillT6",
+  "Tray"
+ ],
+ "weigh_chain": {
+  "tray_to_carrier_gap": 0.0,
+  "tray_x_carrier_mm3": 0.0,
+  "tray_to_base_gap": 0.8,
+  "tray_to_spine_gap": 0.8,
+  "tray_to_shaft_gap": 2.004,
+  "tray_to_paddle_gap": 0.6,
+  "tray_to_sensorplate_gap": 1.2,
+  "carrier_to_base_gap": 0.885,
+  "carrier_to_sensorplate_gap": 1.0,
+  "carrier_to_stops_gap": 0.5,
+  "carrier_to_loadcell_fixed_end_gap": 0.75,
+  "spacer_to_carrier_gap": 0.0,
+  "spacer_to_loadcell_gap": 0.0,
+  "boss_to_loadcell_gap": 0.0
+ },
+ "lid_sweep_tri_hits": {
+  "0": {
+   "cup": 0,
+   "tray": 0,
+   "spine": 0
+  },
+  "30": {
+   "cup": 0,
+   "tray": 0,
+   "spine": 0
+  },
+  "60": {
+   "cup": 0,
+   "tray": 0,
+   "spine": 0
+  },
+  "90": {
+   "cup": 0,
+   "tray": 0,
+   "spine": 0
+  },
+  "105": {
+   "cup": 0,
+   "tray": 0,
+   "spine": 0
+  }
+ },
+ "handle_to_lid_gap": 0.975,
+ "gang_open": {
+  "table": [
+   {
+    "deg": 0,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   },
+   {
+    "deg": 10,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   },
+   {
+    "deg": 20,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   },
+   {
+    "deg": 30,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   },
+   {
+    "deg": 40,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   },
+   {
+    "deg": 50,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   },
+   {
+    "deg": 60,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   },
+   {
+    "deg": 70,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   },
+   {
+    "deg": 80,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   },
+   {
+    "deg": 90,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   },
+   {
+    "deg": 100,
+    "paddle_x_tray": 0,
+    "paddle_x_base": 0,
+    "paddle_x_spine": 0,
+    "paddle_x_lid6": 0,
+    "shaft_x_knuckles": 0,
+    "lids_x_cups": 0,
+    "lids_x_spine": 0
+   }
+  ],
+  "all_zero": true
+ },
+ "single_lid_shaft_tri": {
+  "30": 0,
+  "60": 0,
+  "100": 0
+ },
+ "template": {
+  "x_cups_mm3": 0.0,
+  "x_lids_tri": 0,
+  "x_spine_mm3": 0.0,
+  "x_tray_mm3": 0.0,
+  "to_tray_gap": 0.0,
+  "to_handle_gap": 0.294
+ },
+ "seal_ring": {
+  "0": {
+   "samples": 354,
+   "fail": {
+    "no_bead": 0,
+    "no_gasket": 0,
+    "low_comp": 0,
+    "unsupported": 0
+   },
+   "first_fail": null,
+   "comp": [
+    0.25,
+    0.25
+   ]
+  },
+  "3": {
+   "samples": 354,
+   "fail": {
+    "no_bead": 0,
+    "no_gasket": 0,
+    "low_comp": 0,
+    "unsupported": 0
+   },
+   "first_fail": null,
+   "comp": [
+    0.25,
+    0.25
+   ]
+  },
+  "6": {
+   "samples": 354,
+   "fail": {
+    "no_bead": 0,
+    "no_gasket": 0,
+    "low_comp": 0,
+    "unsupported": 0
+   },
+   "first_fail": null,
+   "comp": [
+    0.25,
+    0.25
+   ]
+  }
+ },
+ "base_inner_walls_at_membrane_z": {
+  "x0": 7.06,
+  "x1": 312.94,
+  "y0": 7.06,
+  "y1": 62.94
+ },
+ "plenum_lip_ring": {
+  "samples": 648,
+  "fail": {
+   "no_carrier": 0,
+   "no_tray": 0
+  }
+ },
+ "membrane": {
+  "x_carrier_mm3": 0.0,
+  "to_stops_gap": 0.539,
+  "to_loadcell_gap": 0.2,
+  "to_pcb_gap": 6.288,
+  "to_battery_gap": 8.884,
+  "to_tray_gap": 2.408,
+  "to_sensorplate_gap": 9.0,
+  "x_base_tri": 0
+ },
+ "spe": {
+  "x_base_tri": 0,
+  "to_loadcell": 0.825,
+  "to_carrier": 1.0,
+  "to_pcb": 10.5,
+  "to_battery": 10.0
+ },
+ "light_hole_open": true,
+ "latch_sweep_tri": {
+  "0": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "1": {
+   "hook_x_tray": 29,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "2": {
+   "hook_x_tray": 20,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "3": {
+   "hook_x_tray": 21,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "4": {
+   "hook_x_tray": 13,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "5": {
+   "hook_x_tray": 8,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "6": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "7": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "8": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "9": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "10": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "11": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "12": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "20": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "45": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "90": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  },
+  "105": {
+   "hook_x_tray": 0,
+   "hook_x_cup": 0,
+   "hook_x_gasket": 0
+  }
+ },
+ "latch_closed": {
+  "hook_x_tray_mm3": 0.0,
+  "hook_to_tray_gap": 0.1,
+  "hook_to_cup_gap": 1.6,
+  "hook_to_neighbor_lid_tri": 0,
+  "bead_centroid_y": 33.85,
+  "hooks_mean_y": 33.9
+ },
+ "floating_hinge": {
+  "shaft_to_lid_knuckle_gap": 0.047,
+  "slot_each_way": 0.25
+ },
+ "lid_parts_sweep_tri": {
+  "0": {
+   "rib_x_cup": 0,
+   "hook_x_cup": 0
+  },
+  "15": {
+   "rib_x_cup": 0,
+   "hook_x_cup": 0
+  },
+  "30": {
+   "rib_x_cup": 0,
+   "hook_x_cup": 0
+  },
+  "60": {
+   "rib_x_cup": 0,
+   "hook_x_cup": 0
+  },
+  "90": {
+   "rib_x_cup": 0,
+   "hook_x_cup": 0
+  },
+  "105": {
+   "rib_x_cup": 0,
+   "hook_x_cup": 0
+  }
+ },
+ "pairwise_checked": 141,
+ "pairwise_hits_mm3": [],
+ "cup_x_tray_mm3": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cup_x_lid_closed_tri": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "parts": {
+  "TrayV3": {
+   "volume_mm3": 93953.69,
+   "shells": 1,
+   "watertight": true,
+   "bbox_mm": [
+    316.0,
+    59.4,
+    19.7
+   ]
+  },
+  "CupV3_0": {
+   "volume_mm3": 10889.66,
+   "shells": 1,
+   "watertight": true,
+   "bbox_mm": [
+    38.0,
+    54.0,
+    21.5
+   ]
+  },
+  "Carrier": {
+   "volume_mm3": 14454.87,
+   "shells": 1,
+   "watertight": true,
+   "bbox_mm": [
+    296.0,
+    54.0,
+    3.9
+   ]
+  },
+  "HingeSpine": {
+   "volume_mm3": 27814.68,
+   "shells": 1,
+   "watertight": true,
+   "bbox_mm": [
+    304.0,
+    5.4,
+    17.3
+   ]
+  },
+  "Gasket_v3": {
+   "volume_mm3": 1991.23,
+   "shells": 1,
+   "watertight": true,
+   "bbox_mm": [
+    310.0,
+    57.4,
+    0.8
+   ]
+  },
+  "LoadCell": {
+   "volume_mm3": 1419.78,
+   "shells": 1,
+   "watertight": true,
+   "bbox_mm": [
+    40.0,
+    6.35,
+    6.35
+   ]
+  },
+  "DriveShaft": {
+   "volume_mm3": 885.69,
+   "shells": 1,
+   "watertight": true,
+   "bbox_mm": [
+    311.6,
+    1.9,
+    2.55
+   ]
+  },
+  "Paddle": {
+   "volume_mm3": 111.21,
+   "shells": 1,
+   "watertight": true,
+   "bbox_mm": [
+    2.0,
+    10.29,
+    14.32
+   ]
+  },
+  "LoadingTemplate": {
+   "volume_mm3": 22031.8,
+   "shells": 1,
+   "watertight": true,
+   "bbox_mm": [
+    312.0,
+    59.4,
+    10.6
+   ]
+  }
+ }
+}

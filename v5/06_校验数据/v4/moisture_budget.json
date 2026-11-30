@@ -1,0 +1,174 @@
+{
+ "assumptions": {
+  "T_C": 25,
+  "V_air_mL": 38.0,
+  "B_air_mg_per_RH": 0.876,
+  "B_pill_mg_per_RH": 50.0,
+  "permeability_barrer": {
+   "PC": 1400,
+   "COC": 10,
+   "PP": 65,
+   "silicone": 40000,
+   "bromobutyl": 150
+  },
+  "opening_per_day": 0.286,
+  "port": {
+   "bore_mm": 0.8,
+   "len_mm": 13
+  },
+  "manifold": {
+   "d_mm": 2.0,
+   "spe_x": 160
+  }
+ },
+ "G_A": {
+  "near": 1.925,
+  "far": 0.45,
+  "first_draft_far": 0.098,
+  "plenum": 82.7
+ },
+ "scenarios": [
+  {
+   "name": "v3 现状（未密封）",
+   "mode": null,
+   "K_in": 871.29,
+   "G_A": 0.0,
+   "sink_RH": 0.0,
+   "breakdown": {
+    "air_paths": 871.3
+   },
+   "RH_eq_at_amb75": 75.0,
+   "tau_hours_with_pills": 1.4
+  },
+  {
+   "name": "C1 PC 盖 + 硅胶垫",
+   "mode": null,
+   "K_in": 16.061,
+   "G_A": 0.0,
+   "sink_RH": 0.0,
+   "breakdown": {
+    "lid": 6.622,
+    "window": 0.277,
+    "tray": 0.172,
+    "gasket": 8.739,
+    "opening": 0.25
+   },
+   "RH_eq_at_amb75": 75.0,
+   "tau_hours_with_pills": 76.0
+  },
+  {
+   "name": "C2 PC 盖 + 溴化丁基垫（只密封）",
+   "mode": null,
+   "K_in": 7.354,
+   "G_A": 0.0,
+   "sink_RH": 0.0,
+   "breakdown": {
+    "lid": 6.622,
+    "window": 0.277,
+    "tray": 0.172,
+    "gasket": 0.033,
+    "opening": 0.25
+   },
+   "RH_eq_at_amb75": 75.0,
+   "tau_hours_with_pills": 166.0
+  },
+  {
+   "name": "C2 + A 每格导气口（上一版）",
+   "mode": "port",
+   "K_in": 7.354,
+   "G_A": 0.45,
+   "sink_RH": 0.0,
+   "breakdown": {
+    "lid": 6.622,
+    "window": 0.277,
+    "tray": 0.172,
+    "gasket": 0.033,
+    "opening": 0.25
+   },
+   "RH_eq_at_amb75": 70.7,
+   "tau_hours_with_pills": 156.5
+  },
+  {
+   "name": "C2 + A 共享干燥腔（本版）",
+   "mode": "plenum",
+   "K_in": 7.354,
+   "G_A": 82.73,
+   "sink_RH": 0.45,
+   "breakdown": {
+    "lid": 6.622,
+    "window": 0.277,
+    "tray": 0.172,
+    "gasket": 0.033,
+    "opening": 0.25
+   },
+   "RH_eq_at_amb75": 47.4,
+   "tau_hours_with_pills": 13.6
+  }
+ ],
+ "day7_far": [
+  {
+   "name": "v3 现状（未密封）",
+   "rh": 76.9
+  },
+  {
+   "name": "C1 PC 盖 + 硅胶垫",
+   "rh": 79.6
+  },
+  {
+   "name": "C2 PC 盖 + 溴化丁基垫（只密封）",
+   "rh": 79.9
+  },
+  {
+   "name": "C2 + A 每格导气口（上一版）",
+   "rh": 76.8
+  },
+  {
+   "name": "C2 + A 共享干燥腔（本版）",
+   "rh": 47.6
+  }
+ ],
+ "day14_far": [
+  {
+   "name": "v3 现状（未密封）",
+   "rh": 76.9
+  },
+  {
+   "name": "C1 PC 盖 + 硅胶垫",
+   "rh": 79.5
+  },
+  {
+   "name": "C2 PC 盖 + 溴化丁基垫（只密封）",
+   "rh": 79.8
+  },
+  {
+   "name": "C2 + A 每格导气口（上一版）",
+   "rh": 75.7
+  },
+  {
+   "name": "C2 + A 共享干燥腔（本版）",
+   "rh": 47.6
+  }
+ ],
+ "spe_current": {
+  "mA_per_mg_day": 0.1241,
+  "amb80": {
+   "mg_day": 24.9,
+   "mA_ideal": 3.1,
+   "mW_at_3V_eff50": 18.6,
+   "Wh_day": 0.45
+  },
+  "amb70": {
+   "mg_day": 17.8,
+   "mA_ideal": 2.21,
+   "mW_at_3V_eff50": 13.3,
+   "Wh_day": 0.32
+  },
+  "amb60": {
+   "mg_day": 10.7,
+   "mA_ideal": 1.33,
+   "mW_at_3V_eff50": 8.0,
+   "Wh_day": 0.19
+  }
+ },
+ "K_base": 19.8
+}

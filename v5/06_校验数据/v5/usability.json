@@ -1,0 +1,267 @@
+{
+ "U1_hook_cup": {
+  "finger_tip": [
+   160.005,
+   54.5,
+   40.699999999999996
+  ],
+  "to_open_lid": 6.3,
+  "to_lid_left": 21.42,
+  "to_lid_right": 17.19,
+  "to_tray": 0.71,
+  "to_cup_target": -1.0
+ },
+ "U2_lift_cup": {
+  "min_to_open_lid": 2.76,
+  "min_to_neighbors": 3.73,
+  "path": [
+   {
+    "dz": 0.0,
+    "lid": 2.82,
+    "left": 10.67,
+    "right": 3.83
+   },
+   {
+    "dz": 2.5,
+    "lid": 2.76,
+    "left": 10.67,
+    "right": 3.76
+   },
+   {
+    "dz": 5.0,
+    "lid": 2.76,
+    "left": 10.67,
+    "right": 3.73
+   },
+   {
+    "dz": 7.5,
+    "lid": 2.76,
+    "left": 10.67,
+    "right": 3.73
+   },
+   {
+    "dz": 10.0,
+    "lid": 2.76,
+    "left": 10.67,
+    "right": 3.75
+   },
+   {
+    "dz": 12.5,
+    "lid": 2.76,
+    "left": 10.67,
+    "right": 3.75
+   },
+   {
+    "dz": 15.0,
+    "lid": 2.78,
+    "left": 10.67,
+    "right": 3.75
+   },
+   {
+    "dz": 17.5,
+    "lid": 3.48,
+    "left": 10.87,
+    "right": 3.73
+   },
+   {
+    "dz": 20.0,
+    "lid": 4.91,
+    "left": 11.43,
+    "right": 3.73
+   },
+   {
+    "dz": 22.5,
+    "lid": 6.8,
+    "left": 11.59,
+    "right": 3.78
+   },
+   {
+    "dz": 25.0,
+    "lid": 7.67,
+    "left": 11.59,
+    "right": 4.49
+   },
+   {
+    "dz": 27.5,
+    "lid": 8.06,
+    "left": 11.59,
+    "right": 5.85
+   },
+   {
+    "dz": 30.0,
+    "lid": 8.46,
+    "left": 11.59,
+    "right": 7.64
+   },
+   {
+    "dz": 32.5,
+    "lid": 8.62,
+    "left": 11.59,
+    "right": 9.67
+   },
+   {
+    "dz": 35.0,
+    "lid": 8.62,
+    "left": 11.59,
+    "right": 11.88
+   }
+  ]
+ },
+ "U3_tray_out": {
+  "lid_angles": [
+   105.0,
+   103.5,
+   102.0,
+   100.5,
+   99.0,
+   97.5,
+   96.0
+  ],
+  "min_gaps": {
+   "lids": 0.85,
+   "shaft": 1.6,
+   "spine": 0.8,
+   "paddle": 0.6,
+   "base": 0.8
+  },
+  "path": [
+   {
+    "dz": 0.0,
+    "lids": 0.85,
+    "shaft": 1.6,
+    "spine": 0.8,
+    "paddle": 2.32,
+    "base": 0.8
+   },
+   {
+    "dz": 3.0,
+    "lids": 0.85,
+    "shaft": 1.6,
+    "spine": 0.8,
+    "paddle": 1.73,
+    "base": 2.44
+   },
+   {
+    "dz": 6.0,
+    "lids": 0.85,
+    "shaft": 1.6,
+    "spine": 0.8,
+    "paddle": 0.91,
+    "base": 4.84
+   },
+   {
+    "dz": 9.0,
+    "lids": 0.85,
+    "shaft": 1.6,
+    "spine": 0.8,
+    "paddle": 0.6,
+    "base": 7.54
+   },
+   {
+    "dz": 12.0,
+    "lids": 0.85,
+    "shaft": 1.6,
+    "spine": 0.8,
+    "paddle": 0.6,
+    "base": 10.4
+   },
+   {
+    "dz": 15.0,
+    "lids": 0.85,
+    "shaft": 1.6,
+    "spine": 1.01,
+    "paddle": 0.6,
+    "base": 13.28
+   },
+   {
+    "dz": 18.0,
+    "lids": 0.98,
+    "shaft": 1.74,
+    "spine": 2.81,
+    "paddle": 0.6,
+    "base": 16.2
+   },
+   {
+    "dz": 21.0,
+    "lids": 2.71,
+    "shaft": 3.62,
+    "spine": 4.55,
+    "paddle": 0.6,
+    "base": 19.14
+   },
+   {
+    "dz": 24.0,
+    "lids": 3.39,
+    "shaft": 5.81,
+    "spine": 6.87,
+    "paddle": 0.6,
+    "base": 22.11
+   },
+   {
+    "dz": 27.0,
+    "lids": 3.71,
+    "shaft": 8.1,
+    "spine": 9.49,
+    "paddle": 0.6,
+    "base": 25.08
+   },
+   {
+    "dz": 30.0,
+    "lids": 3.71,
+    "shaft": 10.66,
+    "spine": 12.23,
+    "paddle": 1.65,
+    "base": 28.05
+   },
+   {
+    "dz": 33.0,
+    "lids": 3.71,
+    "shaft": 13.34,
+    "spine": 15.03,
+    "paddle": 4.39,
+    "base": 31.03
+   },
+   {
+    "dz": 36.0,
+    "lids": 3.71,
+    "shaft": 16.11,
+    "spine": 17.9,
+    "paddle": 7.26,
+    "base": 34.02
+   },
+   {
+    "dz": 39.0,
+    "lids": 3.75,
+    "shaft": 18.96,
+    "spine": 20.78,
+    "paddle": 10.2,
+    "base": 37.0
+   },
+   {
+    "dz": 42.0,
+    "lids": 4.06,
+    "shaft": 21.83,
+    "spine": 23.68,
+    "paddle": 13.17,
+    "base": 39.99
+   },
+   {
+    "dz": 45.0,
+    "lids": 4.37,
+    "shaft": 24.72,
+    "spine": 26.61,
+    "paddle": 16.15,
+    "base": 42.98
+   }
+  ]
+ },
+ "U4_ear": {
+  "under_clearance_mm": 13.0,
+  "finger_thickness_mm": 12.0,
+  "ledge_mm": 3.5,
+  "ear_len_mm": 20.0,
+  "finger_to_base": 2.15,
+  "finger_to_tray": 0.3,
+  "finger_top_vs_ear_bottom": 0.0
+ }
+}

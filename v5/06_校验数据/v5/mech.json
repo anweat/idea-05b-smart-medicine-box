@@ -1,0 +1,120 @@
+{
+ "single_lid": {
+  "lip_len_mm": 185.7,
+  "lip_k_N_per_mm2": 0.0231,
+  "lip_strain": 0.125,
+  "lip_force_closed_N": 1.29,
+  "magnets_closed_N": 3.0,
+  "lid_mass_g": 6.98,
+  "hold_torque_closed_Nmm": 57.0,
+  "finger_force_at_front_tab_peak_N": 1.02,
+  "lip_centroid_vs_magnet_mean_y": [
+   33.85,
+   33.9
+  ],
+  "lip_engaged_below_deg": 4.3,
+  "hold_torque_min_0to15deg_Nmm": 2.4,
+  "gravity_keeps_open_above_deg": 80.8,
+  "hold_margin_vs_lip": 2.32
+ },
+ "gang_open": {
+  "paddle_arm_mm": 11.0,
+  "idle_deg": 13.0,
+  "stagger_deg": 1.5,
+  "peak_staggered_N": 9.1,
+  "peak_simultaneous_N": 36.25,
+  "lift_7_lids_weight_N": 1.35,
+  "final_lid_angles_deg": [
+   105.0,
+   103.5,
+   102.0,
+   100.5,
+   99.0,
+   97.5,
+   96.0
+  ]
+ },
+ "pressure": {
+  "lid_area_in_seal_mm2": 2237.0,
+  "dP_to_pop_lid_Pa": 792.0,
+  "dT_to_pop_lid_C": 2.33,
+  "plenum_volume_mL": 305.0,
+  "breather": {
+   "bore_mm": 0.5,
+   "len_mm": 50.0,
+   "equalize_tau_s": 1.78,
+   "air_in_per_5C_drop_mL": 5.1,
+   "vapor_in_per_5C_drop_mg": 0.094,
+   "diffusion_mg_day_per_RH": 0.196
+  },
+  "note": "腔的全部边界（日盖、托盘、软唇、干燥盆）都在秤上，压差只是内力，不影响读数；但会顶开日盖 → 需要呼吸管"
+ },
+ "weighing": {
+  "mass_g": {
+   "tray": 86.2,
+   "cups": 68.6,
+   "lids": 48.9,
+   "pan": 60.0,
+   "sensor_plate": 29.4,
+   "spe_module": 6.0,
+   "tray_magnets": 1.1,
+   "plenum_lip": 2.3,
+   "misc": 3.0
+  },
+  "floating_total_g": 305.5,
+  "with_max_pills_g": 347.5,
+  "load_cell_range_g": 500.0,
+  "range_used": 0.7,
+  "plenum_lip": {
+   "len_mm": 639.0,
+   "force_N": 0.37,
+   "tray_weight_on_balls_N": 2.01,
+   "fraction_of_ball_preload": 0.184
+  },
+  "shunts": {
+   "fpc_k_N_per_mm": 0.0173,
+   "load_cell_k_N_per_mm": 24.5,
+   "fpc_share": 0.0007
+  },
+  "min_float_fixed_gap_mm": 0.239,
+  "lid_open_reading_step_g": 6.98,
+  "note": "闭盖时日盖经软唇 + 磁铁挂在托盘上（在秤上）；开某一格时该盖重量转给铰链，读数少 7.0 g，按霍尔状态补偿"
+ },
+ "humidity": {
+  "K_cell": 7.96,
+  "K_cell_breakdown": {
+   "lid_PC": 6.622,
+   "lip_TPE": 0.919,
+   "tray_PP": 0.172,
+   "opening": 0.25
+  },
+  "K_plenum": 1.75,
+  "K_plenum_breakdown": {
+   "tray_bottom_PP": 0.605,
+   "plenum_lip_butyl": 0.949,
+   "breather": 0.196
+  },
+  "G_cell": 82.7,
+  "amb80": {
+   "cell_RH": 48.1,
+   "spe_mg_day": 20.1,
+   "mA_ideal": 2.5,
+   "mW_3V_eff50": 15.0,
+   "Wh_day": 0.36
+  },
+  "amb70": {
+   "cell_RH": 47.2,
+   "spe_mg_day": 14.4,
+   "mA_ideal": 1.78,
+   "mW_3V_eff50": 10.7,
+   "Wh_day": 0.257
+  },
+  "amb60": {
+   "cell_RH": 46.3,
+   "spe_mg_day": 8.6,
+   "mA_ideal": 1.07,
+   "mW_3V_eff50": 6.4,
+   "Wh_day": 0.154
+  }
+ }
+}
