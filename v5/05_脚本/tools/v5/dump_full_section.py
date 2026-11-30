@@ -11,7 +11,7 @@ sys.path.insert(0, HERE)
 import params as P
 
 ROOT = os.path.dirname(os.path.dirname(HERE))
-X = P.CELL_CX[3] + 0.013                     # v4：过第四格中轴（通光孔 / SPE 模块都在这个截面上）
+X = float(os.environ.get('SECX', P.CELL_CX[3])) + 0.013    # 默认过第四格中轴；SECX 指定其他剖切位置
 for o in bpy.data.objects:                   # 闭盖状态出图
     if o.name.startswith('Lid_'):
         o.rotation_euler = (0, 0, 0)
@@ -73,4 +73,4 @@ for o in bpy.context.view_layer.objects:          # 配件（装药模板）在�
     col = list(m.diffuse_color)[:3] if m else [0.8, 0.8, 0.8]
     out.append(dict(name=o.name, mat=m.name if m else '', color=col, loops=loops, closed=closed))
     print('CUT', o.name, len(loops), sum(closed))
-json.dump(dict(x=X, parts=out), open(os.path.join(ROOT, 'model', 'v5', 'full_section.json'), 'w'))
+json.dump(dict(x=X, parts=out), open(os.path.join(ROOT, 'model', 'v5', os.environ.get('SECOUT', 'full_section.json')), 'w'))

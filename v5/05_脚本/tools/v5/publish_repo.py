@@ -4,10 +4,12 @@
 写入：
     v5/            文档、模型、打印件、渲染图、脚本、校验数据 + README
     README.md      许可一节之后加 v5 一节（只加一次）
-网页（docs/v5/）另由 make_site 类脚本生成，不在这里。
+    docs/v5/       GitHub Pages：index.html（介绍页）+ 3d.html（3D 实时预览）+ assets/
+    docs/index.html、docs/v3/index.html   顶部入口条指向 v5（每次按最新文案重写）
+专利附图与说明（design/patent/）**不**同步：仓库是公开的，申请前公开会影响新颖性。
 之后在仓库目录里 git add / commit / push。
 """
-import os, sys, shutil, glob
+import os, re, sys, shutil, glob, subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -15,13 +17,13 @@ REPO = os.path.abspath(sys.argv[1])
 J = lambda *p: os.path.join(ROOT, *p)
 
 FILES = {
-    '01_设计文档': [J('design', f) for f in ('38_v5_复杂度收敛与力学可用性验证.md', '35_防潮方案v4_试验报告.md',
+    '01_设计文档': [J('design', f) for f in ('38_v5_复杂度收敛与力学可用性验证.md', '35_防潮方案v4_试验报告.md', '42_成本估算_v5.md',
                                          '41_整机v5_剖面B-B.png', '39_力学曲线_v5.png',
                                          '37_整机v4_剖面B-B_防潮.png', '36_湿度预算_v4.png')],
     '02_三维模型': [J('model', 'v5', f) for f in ('IDEA-05_box_v5.blend', 'IDEA-05_box_v5.glb', 'IDEA-05_box_v5_closed.glb')]
                  + [J('model', 'v4', 'IDEA-05_box_v4.blend')],
     '03_打印件': sorted(glob.glob(J('stl', 'v5_*.stl'))),
-    '04_渲染图': sorted(glob.glob(J('renders', 'v5', '*.png'))),
+    '04_渲染图': sorted(glob.glob(J('renders', 'v5', '*.png'))) + sorted(glob.glob(J('renders', 'v5', 'full', '*.png'))),
     '05_脚本/tools/v5': sorted(glob.glob(J('tools', 'v5', '*.py'))),
     '05_脚本/tools/v4': sorted(glob.glob(J('tools', 'v4', '*.py'))),
     '05_脚本/tools/v2': [J('tools', 'v2', 'lib.py')],
@@ -107,3 +109,35 @@ if '## 新版 v5' not in txt:
     txt = txt.replace(key, ROOT_SECTION + key, 1) if key in txt else ROOT_SECTION + txt
     open(rd, 'w', encoding='utf-8').write(txt)
 print('COPIED', n, 'files →', dst)
+
+# ---------------------------------------------------------------- docs/v5 页面 + 入口条
+web = os.path.join(REPO, 'docs', 'v5')
+os.makedirs(web, exist_ok=True)
+subprocess.run([sys.executable, os.path.join(HERE, 'make_3d_page.py'), web, '../assets/model-viewer.min.js'], check=True)
+subprocess.run([sys.executable, os.path.join(HERE, 'make_intro.py'), os.path.join(web, 'index.html'), '3d.html'], check=True)
+LIC = 'https://github.com/anweat/idea-05b-smart-medicine-box/blob/main/LICENSE'
+
+
+def banner(prefix, here_is_v3=False):
+    lead = '当前为 v3（2026-10-26），已有新版 v5' if here_is_v3 else '新版 v5：无耗材主动防潮 · 软唇密封 + 磁吸日盖 · 错相联动全开'
+    return ('<div id="v5-banner" style="background:#0F8A6E;color:#fff;text-align:center;font-size:14px;padding:9px 16px">'
+            f'{lead} · <a href="{prefix}" style="color:#fff;font-weight:700">看介绍页</a> · '
+            f'<a href="{prefix}3d.html" style="color:#fff;font-weight:700">3D 实时预览</a>'
+            f' · <a href="{LIC}" style="color:#fff">CC BY-NC 4.0，商用请联系</a></div>')
+
+
+for page, prefix, is_v3 in ((os.path.join(REPO, 'docs', 'index.html'), 'v5/', False),
+                            (os.path.join(REPO, 'docs', 'v3', 'index.html'), '../v5/', True)):
+    t = open(page, encoding='utf-8').read()
+    t = re.sub(r'<div id="v5-banner".*?</div>\n?', '', t, flags=re.S)
+    if not is_v3:
+        t = re.sub(r'<div id="v3-banner".*?</div>\n?', '', t, flags=re.S)       # 旧的 v3 入口条由 v5 入口条取代
+    t = re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + '\n' + banner(prefix, is_v3) + '\n', t, count=1)
+    open(page, 'w', encoding='utf-8').write(t)
+txt = open(rd, encoding='utf-8').read()
+if '介绍页**：https://anweat.github.io/idea-05b-smart-medicine-box/v5/' not in txt:
+    txt = txt.replace('- 文件：[`v5/`](v5/)，说明见 [`v5/README.md`](v5/README.md)',
+                      '- **介绍页**：https://anweat.github.io/idea-05b-smart-medicine-box/v5/　·　**3D 实时预览**：https://anweat.github.io/idea-05b-smart-medicine-box/v5/3d.html\n'
+                      '- 文件：[`v5/`](v5/)，说明见 [`v5/README.md`](v5/README.md)', 1)
+    open(rd, 'w', encoding='utf-8').write(txt)
+print('DOCS', web)

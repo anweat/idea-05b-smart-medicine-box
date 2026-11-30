@@ -83,10 +83,13 @@ def lid(i, deg):
 
 
 def gang(deg):
-    """联动全开：7 盖 + 驱动轴 + 拨片一起转。"""
+    """联动全开（v5 错相）：拨片 / 驱动轴转到 118°，第 i 格日盖停在 105 − 1.5 i 度。"""
     for o in bpy.data.objects:
-        if o.name.startswith(('Lid_', 'DriveShaft', 'Paddle')) and o.parent is None:
-            o.rotation_euler = (math.radians(-deg), 0, 0)
+        if o.name.startswith(('DriveShaft', 'Paddle')) and o.parent is None:
+            o.rotation_euler = (math.radians(-P.PADDLE['open_deg']), 0, 0)
+        if o.name.startswith('Lid_') and o.parent is None:
+            i = int(o.name.split('_')[1])
+            o.rotation_euler = (math.radians(-(P.PADDLE['open_deg'] - P.DOG_IDLE - P.DOG_STAGGER * i)), 0, 0)
 
 
 def show_template():
@@ -132,46 +135,46 @@ for mode in modes:
     if mode == 'hero':
         lid(SHOW, 100)
         camera(sc, (0.300, -0.560, 0.400), (0.158, 0.032, 0.040), lens=74)
-        render(sc, 'hero_v3')
+        render(sc, 'hero_v5')
     elif mode == 'allopen':
         gang(100)
         camera(sc, (0.30, -0.50, 0.46), (0.160, 0.040, 0.040), lens=70)
-        render(sc, 'allopen_v3')
+        render(sc, 'allopen_v5')
     elif mode == 'loading':
         # 批量装药：联动全开 → 捏两端提耳整盘提出 → 盖上装药漏斗模板
         gang(100)
         show_template()
         lift(['TrayV3', 'TrayDay', 'CupV3_', 'Pill_', 'Gasket_v3', 'LoadingTemplate'], 0.060)
         camera(sc, (0.34, -0.50, 0.50), (0.160, 0.035, 0.070), lens=60)
-        render(sc, 'loading_v3')
+        render(sc, 'loading_v5')
     elif mode == 'front':
         lid(SHOW, 0); fl.hide_render = bd.hide_render = True
         sc.render.film_transparent = True                 # 正交视图透明底，排版时再铺底色
         sc.render.image_settings.color_mode = 'RGBA'
         camera(sc, (0.16, -1.0, 0.030), (0.16, 0.035, 0.030), ortho=0.365)
-        render(sc, 'front_v3')
+        render(sc, 'front_v5')
     elif mode == 'top':
         lid(SHOW, 100); fl.hide_render = bd.hide_render = True
         sc.render.film_transparent = True
         sc.render.image_settings.color_mode = 'RGBA'
         camera(sc, (0.16, 0.035, 1.0), (0.16, 0.035, 0.0), ortho=0.375)
-        render(sc, 'top_v3')
+        render(sc, 'top_v5')
     elif mode == 'cup':
         lid(SHOW, 100)
         camera(sc, (CX + 0.050, -0.050, 0.150), (CX, 0.036, 0.032), lens=50)
-        render(sc, 'cup_v3')
+        render(sc, 'cup_v5')
     elif mode == 'exp':
         lid(SHOW, 0)
         lift(['PCB', 'Battery', 'BattTxt', 'Speaker'], 0.014)
         lift(['LoadCell', 'StrainGauge'], 0.030)
-        lift(['SensorPlate', 'LED_', 'IR_', 'Carrier', 'LC_Spacer'], 0.046)
-        lift(['TrayV3', 'TrayDay'], 0.078)
+        lift(['SensorPlate', 'LED_', 'IR_', 'Carrier', 'LC_Spacer', 'SPE_', 'RH_Plenum', 'Breather', 'FPC', 'PlenumLip'], 0.046)
+        lift(['TrayV3', 'TrayDay', 'TrayMag_'], 0.078)
         lift(['Gasket_v3'], 0.100)
         lift(['CupV3_', 'Pill_'], 0.125)
         lift(['Lid_', 'Hinge_'], 0.165)
         sc.view_settings.exposure = -0.95
         camera(sc, (0.55, -0.64, 0.36), (0.16, 0.035, 0.100), lens=46)
-        render(sc, 'exploded_v3')
+        render(sc, 'exploded_v5')
     elif mode == 'weigh':
         # 称重链：拿掉日盖/杯/密封垫/前脸小件/传感板与主板，托盘抬起 40 mm 露出 3 个球脚与锥窝/V 槽/平面；底座只切掉前壁
         hide(['Lid_', 'Hinge_', 'CupV3_', 'Pill_', 'Gasket_v3', 'HingeRail',
@@ -182,4 +185,4 @@ for mode in modes:
         bisect_copy('Seam', 0.010)
         sc.view_settings.exposure = -1.35
         camera(sc, (0.43, -0.29, 0.17), (0.16, 0.040, 0.034), lens=42)
-        render(sc, 'weigh_v3')
+        render(sc, 'weigh_v5')

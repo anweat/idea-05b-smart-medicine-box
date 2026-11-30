@@ -10,6 +10,7 @@
 
 ## 新版 v5（2026-11-30）
 
+- **介绍页**：https://anweat.github.io/idea-05b-smart-medicine-box/v5/　·　**3D 实时预览**：https://anweat.github.io/idea-05b-smart-medicine-box/v5/3d.html
 - 文件：[`v5/`](v5/)，说明见 [`v5/README.md`](v5/README.md)
 - 防潮改为**浮动干燥盆 + 固态电解除湿**（无耗材），日盖 TPE 软唇 + 磁吸闭锁，拨爪错相联动全开；含几何 / 力学 / 可用性 / 倒药仿真校验。
 
