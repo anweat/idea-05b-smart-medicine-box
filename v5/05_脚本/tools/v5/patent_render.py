@@ -178,7 +178,8 @@ def fig2():
         '7': ('Paddle', (318.6, 61.0, 34.0)), '11': ('LidLip_4', (CX[4] + 19.95, 40, 42.0)),
         '12': ('MagPost_3', (c3 + 21.0, P.POCKET_CY + 6, 41.0)), '21': ('Hinge_2_16', (CX[2] + 16, 66, 44.35)),
         '24': ('CupV3_2', (CX[2], y_fl + 2.0, P.CUP_Z0 + P.CUP_H + P.HANDLE_H)),
-        '25': ('CupV3_1', (CX[1], P.CUP_Y0 + 0.5, P.CUP_Z0 + P.LIP_Z + 0.5))})
+        '25': ('CupV3_1', (CX[1], P.CUP_Y0 + 0.5, P.CUP_Z0 + P.LIP_Z + 0.5)),
+        '26': ('TrayV3', (P.TRAY_X0 + P.TRAY_W + P.EAR['x_out'] - 0.5, sum(P.EAR['y']) / 2, P.EAR['z'][1]))})
 
 
 def fig3():

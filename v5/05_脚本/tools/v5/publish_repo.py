@@ -29,7 +29,7 @@ FILES = {
     '05_脚本/tools/v2': [J('tools', 'v2', 'lib.py')],
     '05_脚本/tools': [J('tools', 'draw_lib.py')],
     '06_校验数据/v5': sorted(glob.glob(J('model', 'v5', '*.json'))),
-    '07_专利附图': sorted(glob.glob(J('design', 'patent', '图*.png'))) + [J('design', 'patent', '专利附图说明_v5.md')],
+    '07_专利附图': [J('design', 'patent', '专利附图拼版_适老智能药盒.png'), J('design', 'patent', '专利附图拼版_适老智能药盒.pdf')],
     '08_商业模式画布': [J('design', f) for f in ('商业模式画布_适老智能药盒.png', '商业模式画布_适老智能药盒.pdf', '43_商业模式画布_v5.md')],
     '06_校验数据/v4': sorted(glob.glob(J('model', 'v4', '*.json'))),
 }
@@ -59,7 +59,7 @@ v5/
 ├─ 04_渲染图/     可用性场景（勾杯 / 整盘提出 / 错相联动全开）、倒药仿真帧
 ├─ 05_脚本/       tools/v5（params.py 一处改参数）、tools/v4
 ├─ 06_校验数据/   几何（full_qa）、力学（mech）、可用性（usability）、倒药仿真、湿度预算
-├─ 07_专利附图/   图1–图12 黑白线稿（Blender Freestyle + 脚本标注）+ 附图说明 / 附图标记说明
+├─ 07_专利附图/   拼版一张：5 幅黑白线稿 + 附图说明 / 附图标记 / 简要说明（PNG / PDF）
 └─ 08_商业模式画布/ BMI 模板填写版（PNG / PDF）+ 文字版
 ```
 
